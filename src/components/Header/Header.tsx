@@ -11,6 +11,7 @@ export const Header: FC = () => {
     return (
         <header className={styles.header}>
             <div className={styles.headerItems}>
+                <NavLink className={styles.brand} to='/'>Atlas</NavLink>
                 <NavLink className={({ isActive }) => clsx(styles.link, { [styles.activeLink]: isActive })} to='/'>Home</NavLink>
                 <NavLink className={({ isActive }) => clsx(styles.link, { [styles.activeLink]: isActive })} to='/favorites'>Favorites</NavLink>
                 <NavLink className={({ isActive }) => clsx(styles.link, { [styles.activeLink]: isActive })} to='/flagdle'>Flagdle</NavLink>

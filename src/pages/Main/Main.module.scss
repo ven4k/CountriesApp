@@ -1,16 +1,48 @@
-.searchInput {
-  margin: 60px 0 60px 0;
-  position: relative;
-  z-index: 1000;
+.main {
+  width: min(1280px, calc(100% - 48px));
+  margin: 0 auto;
+  flex: 1;
 }
+
+.pageIntro {
+  min-height: 150px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 44px 0 32px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 6px;
+  color: #718096;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.pageIntro h1 {
+  color: #172033;
+  font-family: "Saira", sans-serif;
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.searchInput {
+  width: 350px;
+  margin-bottom: -2px;
+}
+
 .mainSection {
   display: flex;
   flex-direction: column;
-  position: relative;
-  z-index: 100;
-  font-family: "Saira", sans-serif;
-  font-weight: 500;
   width: 100%;
+  padding-bottom: 48px;
+  font-family: "Saira", sans-serif;
+
   .loader {
     display: flex;
     align-items: center;
@@ -19,8 +51,25 @@
     height: 400px;
     margin: 0 auto;
   }
-  .mainContent {
-    display: flex;
-    align-self: center;
+}
+
+@media (max-width: 768px) {
+  .main {
+    width: min(100% - 32px, 1280px);
+  }
+
+  .pageIntro {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 20px;
+    padding: 32px 0 24px;
+  }
+
+  .pageIntro h1 {
+    font-size: 42px;
+  }
+
+  .searchInput {
+    width: 100%;
   }
 }

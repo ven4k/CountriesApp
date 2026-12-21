@@ -1,40 +1,54 @@
 .header {
-  border-radius: 0 0 10px 10px;
+  width: 100%;
+  height: 72px;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 80px;
-  margin: 0;
-  padding: 0;
-  font-weight: 700;
-  flex: 1;
-  font-family: "PT Sans Caption", sans-serif;
+  position: relative;
   z-index: 1000;
+  border-bottom: 1px solid rgba(23, 32, 51, 0.08);
+  background: rgba(244, 246, 248, 0.88);
+  backdrop-filter: blur(16px);
+  font-family: "PT Sans Caption", sans-serif;
 
   .headerItems {
+    width: min(1280px, calc(100% - 48px));
     display: flex;
-    justify-content: center;
     align-items: center;
+    gap: 8px;
+  }
+
+  .brand {
+    margin-right: auto;
+    color: #172033;
+    font-family: "Saira", sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -0.04em;
   }
 
   .activeLink {
-    display: inherit;
-    border-bottom: 4px solid gold;
+    color: #316bf6 !important;
+    background: #eaf0ff;
   }
 
   .link {
-    display: inherit;
-    color: white;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 14px;
+    border-radius: 9px;
+    color: #566176;
     text-decoration: none;
-    font-size: 2.5rem;
-    margin-right: 40px;
-    text-shadow: 1px 1px 4px #000;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.18s ease;
   }
 
   a:hover {
-    transform: scale(1.1);
-    color: red;
-    transition: 0.2s;
+    color: #316bf6;
+    background: #eef2f7;
   }
 
   .burgerMenu {
@@ -47,6 +61,13 @@
 }
 @media (max-width: 768px) {
   .header {
+    height: 64px;
+
+    .headerItems {
+      width: calc(100% - 32px);
+      justify-content: flex-end;
+    }
+
     .headerItems {
       display: none;
     }

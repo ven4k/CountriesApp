@@ -1,5 +1,9 @@
 .empty {
-    margin: 20px 0 0 0;
-    font-size: 3rem;
+    min-height: 420px;
+    display: grid;
+    place-items: center;
+    margin: 0;
+    color: #718096;
+    font-size: clamp(28px, 5vw, 44px);
     text-align: center;
 }
