@@ -1,17 +1,10 @@
 .favoritePage {
   position: relative;
-  z-index: 1;
-  margin: 20px 0 0 0;
-  font-family: "Saira, sans-serif";
+  width: min(1280px, calc(100% - 48px));
+  min-height: calc(100vh - 170px);
+  margin: 44px auto 0;
+  font-family: "Saira", sans-serif;
   font-weight: 400;
-
-  .favoriteBlock {
-    margin: 10px 0 0 0;
-    padding: 20px;
-    background-color: #1e2531;
-    display: flex;
-    font-size: 20px;
-  }
 }
 
 @media (min-width: 271px) and (max-width: 768px) {

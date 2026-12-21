@@ -1,5 +1,6 @@
 .modalAll {
-    background: rgba(37, 39, 43, 0.9);
+    background: rgba(23, 32, 51, 0.62);
+    backdrop-filter: blur(10px);
     position: fixed;
     top: 0;
     left: 0;
@@ -13,35 +14,40 @@
 }
 
 .modalContent {
-    font-family: 'Saira, sans-serif';
-    padding: 20px;
-    -webkit-box-shadow: 0px 0px 10px 5px rgba(255, 255, 255, 0.6);
-    -moz-box-shadow: 0px 0px 10px 5px rgba(255, 255, 255, 0.6);
-    box-shadow: 0px 0px 10px 5px rgba(255, 255, 255, 0.6);
+    font-family: "Saira", sans-serif;
+    padding: 24px;
+    box-shadow: 0 24px 70px rgba(23, 32, 51, 0.24);
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 800px;
-    height: 660px;
+    width: min(760px, calc(100vw - 40px));
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
     z-index: 10;
-    border-radius: 10px;
+    border: 1px solid #e5e9ef;
+    border-radius: 18px;
+    background: #fff;
 
     img {
-        border-radius: 6px;
+        display: block;
+        border-radius: 10px;
         width: 100%;
-        height: 400px;
+        max-height: 390px;
+        object-fit: cover;
+        border: 1px solid #e5e9ef;
     }
 
     .countryInform {
         margin: 20px 0 0 10px;
         align-self: flex-start;
-        color: #f7f7f7;
-        font-size: 20px;
+        color: #566176;
+        font-size: 16px;
+        line-height: 1.7;
 
         span {
             width: 60px;
-            color: gold;
-            font-weight: 600;
+            color: #172033;
+            font-weight: 700;
         }
     }
 }

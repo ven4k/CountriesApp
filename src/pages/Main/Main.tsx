@@ -30,17 +30,23 @@ export const Main: FC = () => {
   };
 
   return (
-    <main>
-      <div className={styles.searchInput}>
-        <TextField
-          label="Search"
-          variant="outlined"
-          onChange={handleChange}
-          sx={TextfieldStyles}
-          value={inputValue}
-          autoComplete="off"
-        />
-      </div>
+    <main className={styles.main}>
+      <section className={styles.pageIntro}>
+        <div>
+          <span className={styles.eyebrow}>Explore the world</span>
+          <h1>Countries</h1>
+        </div>
+        <div className={styles.searchInput}>
+          <TextField
+            label="Search country"
+            variant="outlined"
+            onChange={handleChange}
+            sx={TextfieldStyles}
+            value={inputValue}
+            autoComplete="off"
+          />
+        </div>
+      </section>
       <section className={styles.mainSection}>
         {err && <h2>{err}</h2>}
         {loading && (

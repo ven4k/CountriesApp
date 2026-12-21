@@ -7,8 +7,6 @@ import { NameTheCountry } from "./pages/NameTheCountry/NameTheCountry";
 import { useAppDispatch } from "./store/hooks";
 import { fetchCountries } from "./store/middlewareThunk/fetchCountries";
 import { Footer } from "./components/Footer/Footer";
-import background from "./assets/jpg/background.jpg";
-import videoBackgroundApp from "./assets/webm/videoBackground.webm";
 import styles from "./App.module.scss";
 
 const App: FC = () => {
@@ -21,14 +19,6 @@ const App: FC = () => {
 
   return (
     <div className={styles.app}>
-      <div className={styles.backgroundApp}>
-        <img src={background} alt="" />
-      </div>
-      <div className={styles.videoBackgroundApp}>
-        <video autoPlay muted loop style={{display: 'none'}}>
-          <source src={videoBackgroundApp} type="video/webm" />
-        </video>
-      </div>
       <div className={styles.appWrapper}>
         <Header />
         <Routes>
